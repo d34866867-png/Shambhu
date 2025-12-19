@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Official Gaming Support</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- SEO Safe -->
+<meta name="description" content="Official gaming support page. Contact us for help and information.">
+<meta name="robots" content="index, follow">
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    color:#fff;
+    text-align:center;
+}
+.container{
+    max-width:420px;
+    margin:80px auto;
+    padding:25px;
+    background:rgba(0,0,0,0.55);
+    border-radius:12px;
+}
+h1{
+    font-size:24px;
+    margin-bottom:10px;
+}
+p{
+    font-size:14px;
+    opacity:0.9;
+}
+.btn{
+    display:block;
+    margin-top:20px;
+    padding:14px;
+    background:#25D366;
+    color:#fff;
+    text-decoration:none;
+    font-size:18px;
+    border-radius:8px;
+    font-weight:bold;
+}
+.footer{
+    margin-top:20px;
+    font-size:12px;
+    opacity:0.7;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+    <h1>🎮 Gaming Support Center</h1>
+    <p>For official help, queries and support related to gaming services.</p>
+
+    <!-- WhatsApp Link -->
+    <a class="btn" href="https://wa.me/918081429634" target="_blank">
+        Chat on WhatsApp
+    </a>
+
+    <div class="footer">
+        © 2025 Gaming Support <br>
+        This page is for information & support only.
+    </div>
+</div>
+</body>
+</html>
